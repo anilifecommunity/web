@@ -14,6 +14,10 @@ const LABELS: Record<string, string> = {
   'tv-universal': 'Universal TV',
   'tv-arm64': 'ARM64 TV',
   'tv-armv7': 'ARMv7 TV',
+  'desktop-base_exe': 'Base Desktop (.exe)',
+  'desktop-base_msi': 'Base Desktop (.msi)',
+  'desktop-portable_exe': 'Portable Desktop (.exe)',
+  'desktop-portable_msi': 'Portable Desktop (.msi)',
 };
 
 const ABI_HELP: Record<DownloadAsset['abi'], string> = {

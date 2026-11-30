@@ -89,12 +89,12 @@ export const SettingsModal: React.FC<{ onClose: () => void }> = ({ onClose }) =>
       : serverIds;
 
   const popularAnimeBackdrops = [
-    { title: 'The Apothecary Diaries', url: 'https://image.tmdb.org/t/p/w1280/tka5fcGkFclwf3brgUZunXHIwAg.jpg' },
-    { title: 'Dandadan', url: 'https://image.tmdb.org/t/p/w1280/dbkN1Nmj0pbL9sjjL0ePHzBtDZB.jpg' },
-    { title: 'Frieren: Beyond Journey\'s End', url: 'https://image.tmdb.org/t/p/w1280/3PwfWIlXvHTrSCRFvQvHdaDRQiL.jpg' },
-    { title: 'Jujutsu Kaisen', url: 'https://image.tmdb.org/t/p/w1280/9jPiGnf6EH7VVKm720vpk865Yqn.jpg' },
-    { title: 'Demon Slayer', url: 'https://image.tmdb.org/t/p/w1280/GnIGBoBoniawSmEy4XWuzFwarO.jpg' },
-    { title: 'Attack on Titan', url: 'https://image.tmdb.org/t/p/w1280/1v0d63laCR7iMSGBPREYHTE69IQ.jpg' },
+    { title: 'The Apothecary Diaries', url: 'https://m.media-amazon.com/images/M/MV5BMDk5NzExZWItODkxOC00MTFkLTljMDUtNjVhYzhlODQ1ZWNlXkEyXkFqcGc@._V1_FMjpg_UX1024_.jpg' },
+    { title: 'Dandadan', url: 'https://m.media-amazon.com/images/M/MV5BNjBjMjk5ZjctZjY3Ny00YjZlLThmYWItZDA1YTI4ZDE1NTBmXkEyXkFqcGc@._V1_FMjpg_UX1024_.jpg' },
+    { title: 'Frieren: Beyond Journey\'s End', url: 'https://m.media-amazon.com/images/M/MV5BYmRmY2RhZTQtM2EzMC00MmQ4LWI5MjktYWY2MzZhMDdhZjkyXkEyXkFqcGc@._V1_FMjpg_UX2160_.jpg' },
+    { title: 'Jujutsu Kaisen', url: 'https://m.media-amazon.com/images/M/MV5BOWRjZmUxYTQtYTRkYy00ZGEzLTk3YWEtZGQ3YWJhZWY0Yjc3XkEyXkFqcGc@._V1_FMjpg_UX1024_.jpg' },
+    { title: 'Demon Slayer', url: 'https://m.media-amazon.com/images/M/MV5BN2RhM2E5MWUtNmRlMS00NTVkLWFkY2QtYmFiYzRlMjE4ZDU0XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg' },
+    { title: 'Attack on Titan', url: 'https://m.media-amazon.com/images/M/MV5BYjVmMTdkY2ItMzZmYS00NjFiLTkyMzgtNTc3NDliNmFkYjU2XkEyXkFqcGc@._V1_FMjpg_UX1024_.jpg' },
   ];
 
   const handleExportData = async () => {
